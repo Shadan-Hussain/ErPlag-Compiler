@@ -1,0 +1,521 @@
+	 1.<program>
+		 2.<moduleDeclarations>
+		 2.<otherModules>
+			 3.MODULE module
+				 4.ID var_demo_array
+				 4.<input_plist>
+					 5.ID x
+						 6.INTEGER integer
+					 5.ID m
+						 6.INTEGER integer
+							 7.<range_arrays>
+								 8.<index_arr>
+									 9.<sign>
+									 9.NUM 2
+								 8.<index_arr>
+									 9.<sign>
+									 9.NUM 20
+					 5.ID p
+						 6.REAL real
+				 4.<ret>
+					 5.ID n
+						 6.INTEGER integer
+					 5.ID k
+						 6.BOOLEAN boolean
+				 4.<moduleDef>
+					 5.<statements>
+						 6.<declareStmt>
+							 7.<idList>
+								 8.ID a
+								 8.ID b
+							 7.INTEGER integer
+						 6.<ioStmt>
+							 7.GET_VALUE get_value
+							 7.ID b
+						 6.<declareStmt>
+							 7.<idList>
+								 8.ID p
+							 7.INTEGER integer
+								 8.<range_arrays>
+									 9.<index_arr>
+										 10.<sign>
+										 10.NUM 2
+									 9.<index_arr>
+										 10.<sign>
+										 10.NUM 20
+						 6.<assignmentStmt>
+							 7.ID a
+							 7.<lvalueIDStmt>
+								 8.PLUS +
+									 9.ID m
+										 10.NUM 5
+									 9.NUM 3
+						 6.<assignmentStmt>
+							 7.ID p
+							 7.<lvalueIDStmt>
+								 8.ID m
+						 6.<assignmentStmt>
+							 7.ID k
+							 7.<lvalueIDStmt>
+								 8.TRUE true
+						 6.<assignmentStmt>
+							 7.ID p
+							 7.<lvalueARRStmt>
+								 8.NUM 10
+								 8.MINUS -
+									 9.MUL *
+										 10.ID a
+										 10.ID b
+									 9.MUL *
+										 10.NUM 20
+										 10.ID h
+						 6.WHILE while
+							 7.AND AND
+								 8.ID k
+								 8.OR OR
+									 9.LE <=
+										 10.ID x
+										 10.ID m
+											 11.NUM 11
+									 9.FALSE false
+							 7.<statements>
+								 8.<declareStmt>
+									 9.<idList>
+										 10.ID p
+									 9.INTEGER integer
+								 8.<declareStmt>
+									 9.<idList>
+										 10.ID b
+									 9.INTEGER integer
+										 10.<range_arrays>
+											 11.<index_arr>
+												 12.<sign>
+												 12.NUM 2
+											 11.<index_arr>
+												 12.<sign>
+												 12.NUM 20
+								 8.<assignmentStmt>
+									 9.ID b
+									 9.<lvalueIDStmt>
+										 10.ID m
+								 8.<assignmentStmt>
+									 9.ID b
+									 9.<lvalueARRStmt>
+										 10.NUM 2
+										 10.PLUS +
+											 11.ID u
+											 11.ID m
+												 12.NUM 6
+								 8.<assignmentStmt>
+									 9.ID p
+									 9.<lvalueIDStmt>
+										 10.MUL *
+											 11.ID b
+												 12.NUM 18
+											 11.NUM 18
+						 6.<assignmentStmt>
+							 7.ID n
+							 7.<lvalueIDStmt>
+								 8.MINUS -
+									 9.ID a
+									 9.ID b
+						 6.<declareStmt>
+							 7.<idList>
+								 8.ID b
+							 7.REAL real
+						 6.<assignmentStmt>
+							 7.ID b
+							 7.<lvalueIDStmt>
+								 8.PLUS +
+									 9.ID b
+									 9.NUM 3
+						 6.<assignmentStmt>
+							 7.ID k
+							 7.<lvalueIDStmt>
+								 8.OR OR
+									 9.GT >
+										 10.ID a
+										 10.ID b
+									 9.GT >
+										 10.ID b
+										 10.NUM 100
+						 6.<ioStmt>
+							 7.PRINT print
+							 7.ID k
+			 3.MODULE module
+				 4.ID f1
+				 4.<input_plist>
+					 5.ID a
+						 6.INTEGER integer
+							 7.<range_arrays>
+								 8.<index_arr>
+									 9.<sign>
+									 9.NUM 10
+								 8.<index_arr>
+									 9.<sign>
+									 9.NUM 30
+					 5.ID b
+						 6.INTEGER integer
+							 7.<range_arrays>
+								 8.<index_arr>
+									 9.<sign>
+									 9.NUM 10
+								 8.<index_arr>
+									 9.<sign>
+									 9.NUM 30
+					 5.ID c
+						 6.REAL real
+				 4.<ret>
+					 5.ID m
+						 6.BOOLEAN boolean
+					 5.ID n
+						 6.INTEGER integer
+				 4.<moduleDef>
+					 5.<statements>
+						 6.<declareStmt>
+							 7.<idList>
+								 8.ID x
+								 8.ID y
+							 7.REAL real
+						 6.<declareStmt>
+							 7.<idList>
+								 8.ID k
+							 7.INTEGER integer
+						 6.<ioStmt>
+							 7.GET_VALUE get_value
+							 7.ID y
+						 6.<ioStmt>
+							 7.GET_VALUE get_value
+							 7.ID x
+						 6.<declareStmt>
+							 7.<idList>
+								 8.ID A
+								 8.ID B
+							 7.INTEGER integer
+								 8.<range_arrays>
+									 9.<index_arr>
+										 10.<sign>
+										 10.NUM 4
+									 9.<index_arr>
+										 10.<sign>
+										 10.NUM 10
+						 6.<ioStmt>
+							 7.GET_VALUE get_value
+							 7.ID B
+						 6.<declareStmt>
+							 7.<idList>
+								 8.ID C
+							 7.INTEGER integer
+								 8.<range_arrays>
+									 9.<index_arr>
+										 10.<sign>
+										 10.NUM 10
+									 9.<index_arr>
+										 10.<sign>
+										 10.NUM 30
+						 6.<assignmentStmt>
+							 7.ID A
+							 7.<lvalueIDStmt>
+								 8.ID B
+						 6.<assignmentStmt>
+							 7.ID C
+							 7.<lvalueIDStmt>
+								 8.ID a
+						 6.<assignmentStmt>
+							 7.ID D
+							 7.<lvalueIDStmt>
+								 8.ID C
+						 6.FOR for
+							 7.ID k
+							 7.<range_for_loop>
+								 8.<index_for_loop>
+									 9.MINUS -
+									 9.NUM 15
+								 8.<index_for_loop>
+									 9.NUM 40
+							 7.<statements>
+								 8.<assignmentStmt>
+									 9.ID x
+									 9.<lvalueIDStmt>
+										 10.PLUS +
+											 11.ID x
+											 11.ID y
+								 8.<declareStmt>
+									 9.<idList>
+										 10.ID u
+										 10.ID v
+									 9.REAL real
+								 8.<assignmentStmt>
+									 9.ID u
+									 9.<lvalueIDStmt>
+										 10.PLUS +
+											 11.ID y
+											 11.MUL *
+												 12.ID c
+												 12.RNUM 34.2
+								 8.<assignmentStmt>
+									 9.ID v
+									 9.<lvalueIDStmt>
+										 10.MINUS -
+											 11.ID u
+											 11.MINUS -
+												 12.MUL *
+													 13.ID c
+													 13.ID p
+												 12.RNUM 20.5E+2
+								 8.SWITCH switch
+									 9.ID k
+									 9.<caseStmts>
+										 10.NUM 10
+											 11.<statements>
+												 12.<declareStmt>
+													 13.<idList>
+														 14.ID A
+													 13.REAL real
+												 12.<declareStmt>
+													 13.<idList>
+														 14.ID B
+													 13.INTEGER integer
+														 14.<range_arrays>
+															 15.<index_arr>
+																 16.<sign>
+																 16.NUM 10
+															 15.<index_arr>
+																 16.<sign>
+																 16.NUM 30
+												 12.<declareStmt>
+													 13.<idList>
+														 14.ID E
+													 13.INTEGER integer
+														 14.<range_arrays>
+															 15.<index_arr>
+																 16.<sign>
+																 16.NUM 4
+															 15.<index_arr>
+																 16.<sign>
+																 16.NUM 10
+												 12.<assignmentStmt>
+													 13.ID B
+													 13.<lvalueARRStmt>
+														 14.NUM 15
+														 14.MUL *
+															 15.ID k
+															 15.NUM 20
+												 12.<assignmentStmt>
+													 13.ID B
+													 13.<lvalueIDStmt>
+														 14.ID C
+												 12.<assignmentStmt>
+													 13.ID E
+													 13.<lvalueIDStmt>
+														 14.ID Q
+										 10.NUM 20
+											 11.<statements>
+												 12.<declareStmt>
+													 13.<idList>
+														 14.ID B
+														 14.ID A
+													 13.REAL real
+														 14.<range_arrays>
+															 15.<index_arr>
+																 16.<sign>
+																	 17.MINUS -
+																 16.NUM 11
+															 15.<index_arr>
+																 16.<sign>
+																 16.NUM 10
+												 12.<assignmentStmt>
+													 13.ID A
+													 13.<lvalueARRStmt>
+														 14.NUM 3
+														 14.PLUS +
+															 15.RNUM 12.90
+															 15.MINUS -
+																 16.MUL *
+																	 17.ID u
+																	 17.ID y
+																 16.ID c
+												 12.<declareStmt>
+													 13.<idList>
+														 14.ID B
+													 13.REAL real
+												 12.<declareStmt>
+													 13.<idList>
+														 14.ID Q
+													 13.INTEGER integer
+												 12.<ioStmt>
+													 13.GET_VALUE get_value
+													 13.ID Q
+												 12.<assignmentStmt>
+													 13.ID u
+													 13.<lvalueIDStmt>
+														 14.PLUS +
+															 15.ID k
+															 15.MINUS -
+																 16.NUM 12
+																 16.MUL *
+																	 17.ID Q
+																	 17.NUM 10
+									 9.DEFAULT default
+										 10.<statements>
+											 11.<assignmentStmt>
+												 12.ID C
+												 12.<lvalueARRStmt>
+													 13.NUM 9
+													 13.PLUS +
+														 14.ID A
+															 15.NUM 15
+														 14.ID Q
+								 8.<assignmentStmt>
+									 9.ID x
+									 9.<lvalueIDStmt>
+										 10.PLUS +
+											 11.ID x
+											 11.MUL *
+												 12.ID u
+												 12.ID v
+								 8.<assignmentStmt>
+									 9.ID k
+									 9.<lvalueIDStmt>
+										 10.NUM 23
+						 6.<assignmentStmt>
+							 7.ID x
+							 7.<lvalueIDStmt>
+								 8.PLUS +
+									 9.ID c
+									 9.ID y
+						 6.<assignmentStmt>
+							 7.ID C
+							 7.<lvalueARRStmt>
+								 8.NUM 18
+								 8.PLUS +
+									 9.ID a
+										 10.NUM 18
+									 9.ID b
+										 10.NUM 18
+						 6.<assignmentStmt>
+							 7.ID A
+							 7.<lvalueARRStmt>
+								 8.NUM 5
+								 8.MINUS -
+									 9.ID B
+										 10.NUM 6
+									 9.NUM 10
+						 6.<declareStmt>
+							 7.<idList>
+								 8.ID A
+							 7.INTEGER integer
+								 8.<range_arrays>
+									 9.<index_arr>
+										 10.<sign>
+										 10.NUM 10
+									 9.<index_arr>
+										 10.<sign>
+										 10.NUM 70
+						 6.<assignmentStmt>
+							 7.ID m
+							 7.<lvalueIDStmt>
+								 8.LT <
+									 9.ID A
+										 10.NUM 5
+									 9.ID C
+										 10.NUM 18
+						 6.<assignmentStmt>
+							 7.ID m
+							 7.<lvalueIDStmt>
+								 8.AND AND
+									 9.GE >=
+										 10.ID c
+										 10.ID x
+									 9.GE >=
+										 10.ID E
+											 11.NUM 10
+										 10.ID y
+						 6.<assignmentStmt>
+							 7.ID n
+							 7.<lvalueIDStmt>
+								 8.MINUS -
+									 9.MUL *
+										 10.NUM 20
+										 10.NUM 8
+									 9.NUM 5
+		 2.DRIVER driver
+			 3.<moduleDef>
+				 4.<statements>
+					 5.<declareStmt>
+						 6.<idList>
+							 7.ID v_1_2_3
+							 7.ID A
+						 6.INTEGER integer
+					 5.<declareStmt>
+						 6.<idList>
+							 7.ID u1
+						 6.BOOLEAN boolean
+					 5.<assignmentStmt>
+						 6.ID A
+						 6.<lvalueIDStmt>
+							 7.NUM 12
+					 5.<declareStmt>
+						 6.<idList>
+							 7.ID p
+						 6.REAL real
+					 5.<assignmentStmt>
+						 6.ID p
+						 6.<lvalueIDStmt>
+							 7.RNUM 23.56
+					 5.<ioStmt>
+						 6.GET_VALUE get_value
+						 6.ID v_1_2_43
+					 5.<declareStmt>
+						 6.<idList>
+							 7.ID B
+							 7.ID C
+						 6.INTEGER integer
+							 7.<range_arrays>
+								 8.<index_arr>
+									 9.<sign>
+									 9.NUM 2
+								 8.<index_arr>
+									 9.<sign>
+									 9.NUM 20
+					 5.<moduleReuseStmt>
+						 6.<optional>
+							 7.<idList>
+								 8.ID v_1_2_3
+								 8.ID u1
+						 6.ID var_demo_array
+						 6.<actual_para_list>
+							 7.<list_item>
+								 8.<sign>
+								 8.ID A
+							 7.<list_item>
+								 8.<sign>
+								 8.ID B
+							 7.<list_item>
+								 8.<sign>
+								 8.ID p
+					 5.<moduleReuseStmt>
+						 6.<optional>
+							 7.<idList>
+								 8.ID v_1_2_3
+								 8.ID k
+						 6.ID var_demo_array
+						 6.<actual_para_list>
+							 7.<list_item>
+								 8.<sign>
+								 8.ID A
+							 7.<list_item>
+								 8.<sign>
+								 8.ID B
+							 7.<list_item>
+								 8.<sign>
+								 8.ID p
+					 5.<assignmentStmt>
+						 6.ID B
+						 6.<lvalueIDStmt>
+							 7.ID C
+					 5.<declareStmt>
+						 6.<idList>
+							 7.ID B
+						 6.REAL real
+		 2.<otherModules>

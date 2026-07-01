@@ -1,0 +1,3 @@
+run tests/semantic/t4.txt out.asm < input.txt
+bt
+quit
